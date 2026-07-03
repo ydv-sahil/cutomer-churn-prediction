@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Note: data/raw/*.csv and models/*.joblib ARE committed on purpose so the
+# Streamlit Community Cloud deployment works without a Kaggle download or
+# a training step.
